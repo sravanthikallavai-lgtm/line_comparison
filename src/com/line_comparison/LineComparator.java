@@ -42,12 +42,20 @@ public class LineComparator {
         line2.p2 = p4;
         Double lengthOfLine2 = line2.length();
 
+        System.out.println("Comparison using compareTo method");
         if (lengthOfLine1.compareTo(lengthOfLine2) == 0) {
             System.out.println("Two lines are equal");
         } else if (lengthOfLine1.compareTo(lengthOfLine2) > 0) {
             System.out.println("Length of Line 1 is greater than Length of Line 2");
         } else {
             System.out.println("Length of Line 1 is less than Length of Line 2");
+        }
+
+        System.out.println("Comparison using equals method");
+        if (lengthOfLine1.equals(lengthOfLine2)) {
+            System.out.println("Two lines are equal");
+        } else {
+            System.out.println("Two lines are not equal");
         }
     }
 }
