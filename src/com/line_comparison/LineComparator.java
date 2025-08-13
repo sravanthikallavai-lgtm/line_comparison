@@ -35,15 +35,19 @@ public class LineComparator {
         Line line1 = new Line();
         line1.p1 = p1;
         line1.p2 = p2;
+        Double lengthOfLine1 = line1.length();
 
         Line line2 = new Line();
         line2.p1 = p3;
         line2.p2 = p4;
+        Double lengthOfLine2 = line2.length();
 
-        if (line1.length().equals(line2.length())) {
+        if (lengthOfLine1.compareTo(lengthOfLine2) == 0) {
             System.out.println("Two lines are equal");
+        } else if (lengthOfLine1.compareTo(lengthOfLine2) > 0) {
+            System.out.println("Length of Line 1 is greater than Length of Line 2");
         } else {
-            System.out.println("Two lines are not equal");
+            System.out.println("Length of Line 1 is less than Length of Line 2");
         }
     }
 }
